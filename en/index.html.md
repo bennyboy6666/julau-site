@@ -27,6 +27,7 @@ First call is **free**
 
 Benoit Gagné, Eng.
 President, Julau Conseil
+LinkedIn (https://www.linkedin.com/in/benoit-gagn%C3%A9-41766679)
 
 Revisions:
 - A: Initial release: **mechanical engineer** since 2008.

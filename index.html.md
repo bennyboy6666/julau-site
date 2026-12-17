@@ -27,6 +27,7 @@ Premier appel **gratuit**
 
 Benoit Gagné, ing.
 Président de Julau Conseil
+LinkedIn (https://www.linkedin.com/in/benoit-gagn%C3%A9-41766679)
 
 Révisions :
 - A : Émission initiale : **ingénieur mécanique** depuis 2008.
