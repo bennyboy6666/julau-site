@@ -1,4 +1,4 @@
-# Julau's site, version 2: the text as displayed (Dec. 16, 2026)
+# Julau's site, version 2: the text as displayed (Dec. 17, 2026)
 
 ## Head
 
@@ -41,12 +41,13 @@ My strengths:
 - 3. ERPs · as needed
 - 4. Plant operations · **18 years**
 - 5. Creativity · included
+- 6. AI governance · **a framework**, with guardrails
 
 Title block: Title Who am I? Rev. D
 
 ## EXAMPLES
 
-Which one looks most like what goes on at your company?
+Which example speaks to you the most?
 
 ### Document preparation
 
@@ -92,6 +93,36 @@ Drawing labels: Index · AI · Drawing · Document · Training
 2. Or you have it build your custom dashboards.
 
 Drawing labels: Conveyor project · Estimate · Conveyor project · AI · 48 h · of 80 h · $720 · of $900
+
+### Tools within a framework
+
+**Before** · Notes:
+1. Your employees each build their own AI tool.
+2. Security: ??
+3. The tool would help others, but it's in just 1 profile.
+
+**After** · Notes:
+1. Your employees have a **framework** to build their own tools.
+2. Productivity tools, with guardrails.
+3. Your tools are shared across the team, safely.
+4. The gains can multiply.
+
+Drawing labels: Tool A · Tool B · Tool C · 1 tool · 1 tool · 1 tool · Framework · Tool A · Tool B · Tool C · 3 tools · 3 tools · 3 tools
+
+### AI governance
+
+**Before** · Notes:
+1. Everyone uses AI as they see fit.
+2. Lots of accounts getting mixed up, and the trendy AI agent.
+3. Confidential info going to the cloud or a personal account?
+
+**After** · Notes:
+1. Governance: controlling AI and how it gets used.
+2. The power people seek elsewhere, but within **your framework**.
+3. Confidential info: a local AI first, on your premises.
+4. And the leading AIs, through a controlled cloud service.
+
+Drawing labels: An AI · Another AI · Confidential · files · Trendy AI agent · Personal account · Work account · Local AI · On site · Leading AI · Controlled service · Collaboration · Professional · harness · Guardrails · Confidential
 
 ### Simpler on-screen steps
 

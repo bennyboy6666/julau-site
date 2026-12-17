@@ -21,6 +21,12 @@
   <link rel="stylesheet" href="../bandes/13-02/bande.css">
   <link rel="stylesheet" href="../accueil.css">
   <link rel="stylesheet" href="../couleurs.css?v=5">
+  <link rel="stylesheet" href="../dessin/feuilles-fr.css">
+  <style>
+    @media (900px < width <= 960px), (1200px < width < 1280px) {
+      #ex-05 .vues { font-size:clamp(14px,1.42vw,18px); line-height:1.1 }
+    }
+  </style>
   <script src="../scene.js"></script>
   <script defer src="../dessin/croquis.js"></script>
   <script defer src="../dessin/exemples-en.js"></script>
@@ -90,7 +96,7 @@
               <p>President, Julau Conseil</p>
               <a href="https://www.linkedin.com/in/benoit-gagn%C3%A9-41766679" rel="noreferrer">LinkedIn</a>
             </div>
-            <svg class="portrait" viewBox="0 0 340 270" role="img" aria-label="Portrait of Benoit Gagné. The five balloons point to the item numbers in My strengths.">
+            <svg class="portrait" viewBox="0 0 340 270" role="img" aria-label="Portrait of Benoit Gagné. The six balloons point to the item numbers in My strengths.">
               <defs>
                 <clipPath id="rond"><circle cx="125" cy="125" r="92"/></clipPath>
                 <marker id="point" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5"><circle cx="3" cy="3" r="3"/></marker>
@@ -103,6 +109,7 @@
               <g class="rep"><path d="M216 138.5 241 138H293"/><circle cx="306" cy="138" r="13"/><text x="306" y="138">3</text></g>
               <g class="rep"><path d="M209 162.5 236 172H293"/><circle cx="306" cy="172" r="13"/><text x="306" y="172">4</text></g>
               <g class="rep"><path d="M195 184.7 222 206H293"/><circle cx="306" cy="206" r="13"/><text x="306" y="206">5</text></g>
+              <g class="rep"><path d="M174 202.9 205 240H293"/><circle cx="306" cy="240" r="13"/><text x="306" y="240">6</text></g>
             </svg>
             <table class="revisions" aria-label="Revisions">
               <thead><tr><th scope="col">Rev.</th> <th scope="col" aria-label="Change"></th></tr></thead>
@@ -122,6 +129,7 @@
                 <tr><th scope="row"><span>3</span></th> <td>ERPs</td> <td>as needed</td>
                 <tr><th scope="row"><span>4</span></th> <td>Plant operations</td> <td><strong>18 years</strong></td>
                 <tr><th scope="row"><span>5</span></th> <td>Creativity</td> <td>included</td>
+                <tr><th scope="row"><span>6</span></th> <td>AI governance</td> <td><strong>a framework</strong>, with guardrails</td>
               </tbody>
             </table>
           </div>
@@ -132,7 +140,7 @@
       <section class="feuille exemples" id="exemples" aria-labelledby="titre-exemples">
         <div class="entete-exemples">
           <h2 class="meta" id="titre-exemples">EXAMPLES</h2>
-          <p>Which one looks most like what goes on <em class="em">at your company?</em></p>
+          <p>Which example <em class="em">speaks to you</em> the most?</p>
         </div>
         <div class="classeur">
           <div id="onglets" role="tablist" aria-labelledby="titre-exemples"></div>
