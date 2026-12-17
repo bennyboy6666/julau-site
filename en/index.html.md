@@ -47,7 +47,7 @@ Title block: Title Who am I? Rev. D
 
 Which one looks most like what goes on at your company?
 
-### From your buried data to your documents
+### Document preparation
 
 **Input** · Notes:
 1. Your context, unsorted.
@@ -66,7 +66,7 @@ Which one looks most like what goes on at your company?
 
 Drawing labels: AI · Emails · Drawings · ERP · Orders · Meetings · Hours · Summaries · Reports · Quotes · Invoices · Purchase orders · And more
 
-### Finding it again
+### Easy to find
 
 **Before** · Notes:
 1. Drawings, documents, training material: hard to find.
@@ -80,32 +80,33 @@ Drawing labels: AI · Emails · Drawings · ERP · Orders · Meetings · Hours �
 
 Drawing labels: Index · AI · Drawing · Document · Training
 
-### Hours and expenses
+### Project tracking
 
 **Before** · Notes:
 1. How many hours on this project?
 2. And the expenses, compared with the estimate?
 
 **After** · Notes:
-1. You ask the AI.
-2. An answer **in a few seconds**, or a custom dashboard.
+1. You ask the AI: an answer **in a few seconds**.
+2. Or you have it build your custom dashboards.
 
 Drawing labels: Conveyor project · Estimate · Conveyor project · AI · 48 h · of 80 h · $720 · of $900
 
-### Multi-step workflows in the ERP
+### Simpler on-screen steps
 
 **Before** · Notes:
 1. To create a project, you have to know the steps.
 2. You jump from one screen to the next.
 
 **After** · Notes:
-1. You ask your AI, or you follow a simplified workflow.
-2. **A single page**, with exactly the info you need.
-3. In the background, the AI or the custom program takes care of the ERP.
+1. You ask your AI.
+2. Or you follow simpler on-screen steps.
+3. **A single page**, with exactly the info you need.
+4. In the background, the AI or the custom program takes care of the ERP.
 
 Drawing labels: ERP · 1 · 2 · 3 · 4 · ERP · AI · Project created
 
-### Building your own tool
+### Custom software
 
 **Before** · Notes:
 1. No software that works for you.
@@ -124,7 +125,8 @@ Drawing labels: Drawings · Time · Costs · Custom · Our software · Drawings 
 
 **After** · Notes:
 1. You work with Julau.
-2. The goal: your headache goes away, and your company **moves faster and makes more money**.
+2. The goal: your headache goes away.
+3. The other goal: your company **moves faster and makes more money**.
 
 ## Where do we start?
 

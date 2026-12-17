@@ -203,6 +203,8 @@ address { display:grid; gap:10px; flex:none; margin-right:3% }
 address a { justify-content:start; font:500 clamp(20px,1.8vw,30px)/1.2 var(--f-mono); letter-spacing:-.03em; gap:18px }
 address .ic { width:26px; height:26px }
 address a:hover { text-decoration:underline; text-underline-offset:5px }
+
+body > footer { background:var(--paper) }
 .pied { display:flex; justify-content:space-between; align-items:center; padding-block:24px; gap:8px; font-size:15px; color:var(--ink-2) }
 .pied a { text-decoration:underline; text-underline-offset:4px }
 

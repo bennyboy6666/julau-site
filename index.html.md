@@ -47,7 +47,7 @@ Cartouche : Titre Qui suis-je ? Rév. D
 
 Lequel ressemble le plus à ce qui se passe chez vous ?
 
-### De vos données enfouies à vos documents
+### Préparation de documents
 
 **Entrée** · Notes :
 1. Votre contexte, en vrac.
@@ -66,7 +66,7 @@ Lequel ressemble le plus à ce qui se passe chez vous ?
 
 Étiquettes du dessin : IA · Courriels · Plans · ERP · Commandes · Meetings · Heures · Résumés · Rapports · Soumissions · Factures · Bons de commande · Et plus
 
-### Retrouver
+### Retrouver facilement
 
 **Avant** · Notes :
 1. Plans, documents, formations : difficiles à trouver.
@@ -80,32 +80,33 @@ Lequel ressemble le plus à ce qui se passe chez vous ?
 
 Étiquettes du dessin : Index · IA · Plan · Document · Formation
 
-### Heures et dépenses
+### Suivi de projet
 
 **Avant** · Notes :
 1. Combien d'heures sur ce projet ?
 2. Et les dépenses, par rapport à l'estimé ?
 
 **Après** · Notes :
-1. Vous le demandez à l'IA.
-2. Réponse **en quelques secondes**, ou tableau de bord sur mesure.
+1. Vous le demandez à l'IA : réponse **en quelques secondes**.
+2. Ou vous lui faites construire vos tableaux de bord sur mesure.
 
 Étiquettes du dessin : Projet convoyeur · Estimé · Projet convoyeur · IA · 48 h · sur 80 h · 720 $ · sur 900 $
 
-### Les flux à plusieurs étapes dans l'ERP
+### Simplification des étapes à l'écran
 
 **Avant** · Notes :
 1. Pour ouvrir un projet, il faut connaître le chemin.
 2. On saute d'un écran à l'autre.
 
 **Après** · Notes :
-1. Vous demandez à votre IA, ou vous suivez un flux simplifié.
-2. **Une seule page**, avec exactement l'info dont vous avez besoin.
-3. En arrière, l'IA ou le programme sur mesure s'occupe de l'ERP.
+1. Vous demandez à votre IA.
+2. Ou vous suivez des étapes simplifiées à l'écran.
+3. **Une seule page**, avec exactement l'info dont vous avez besoin.
+4. En arrière, l'IA ou le programme sur mesure s'occupe de l'ERP.
 
 Étiquettes du dessin : ERP · 1 · 2 · 3 · 4 · ERP · IA · Projet créé
 
-### Créer son propre outil
+### Un logiciel sur mesure
 
 **Avant** · Notes :
 1. Pas de logiciel qui fonctionne pour vous.
@@ -124,7 +125,8 @@ Lequel ressemble le plus à ce qui se passe chez vous ?
 
 **Après** · Notes :
 1. Vous faites affaire avec Julau.
-2. Le but : votre irritant disparaît, et votre compagnie **va plus vite et fait plus d'argent**.
+2. Le but : votre irritant disparaît.
+3. L'autre but : votre compagnie **va plus vite et fait plus d'argent**.
 
 ## Par où commencer ?
 
