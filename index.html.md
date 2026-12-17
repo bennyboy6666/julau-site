@@ -1,4 +1,4 @@
-# Le site de Julau, version 2 : le texte tel qu'affiché (généré depuis la page, 16 déc. 2026)
+# Le site de Julau, version 2 : le texte tel qu'affiché (généré depuis la page, 17 déc. 2026)
 
 ## En-tête
 
@@ -41,12 +41,13 @@ Mes forces :
 - 3. Les ERP · selon besoin
 - 4. La réalité d'une usine · **18 ans**
 - 5. La créativité · incluse
+- 6. La gouvernance de l'IA · **un cadre**, des garde-fous
 
 Cartouche : Titre Qui suis-je ? Rév. D
 
 ## DES EXEMPLES
 
-Lequel ressemble le plus à ce qui se passe chez vous ?
+Quel exemple vous parle le plus ?
 
 ### Préparation de documents
 
@@ -92,6 +93,36 @@ Lequel ressemble le plus à ce qui se passe chez vous ?
 2. Ou vous lui faites construire vos tableaux de bord sur mesure.
 
 Étiquettes du dessin : Projet convoyeur · Estimé · Projet convoyeur · IA · 48 h · sur 80 h · 720 $ · sur 900 $
+
+### Outils encadrés
+
+**Avant** · Notes :
+1. Vos employés bâtissent chacun leur outil d'IA.
+2. La sécurité : ??
+3. L'outil aiderait d'autres, mais il est juste dans 1 profil.
+
+**Après** · Notes :
+1. Vos employés ont un **cadre** pour bâtir leurs propres outils.
+2. Des outils de productivité, avec des garde-fous.
+3. Vos outils se partagent dans l'équipe, de façon sécuritaire.
+4. Les gains peuvent se multiplier.
+
+Étiquettes du dessin : Outil A · Outil B · Outil C · 1 outil · 1 outil · 1 outil · Cadre · Outil A · Outil B · Outil C · 3 outils · 3 outils · 3 outils
+
+### Gouvernance de l'IA
+
+**Avant** · Notes :
+1. Chacun se sert de l'IA comme il l'entend.
+2. Plein de comptes qui se mélangent, et l'agent à la mode.
+3. Du confidentiel part vers le nuage ou un compte personnel ?
+
+**Après** · Notes :
+1. La gouvernance : contrôler l'IA et l'usage qu'on en fait.
+2. Le pouvoir qu'on cherche ailleurs, mais dans **votre cadre**.
+3. Le confidentiel : d'abord une IA locale, chez vous.
+4. Et les IA de pointe, par un service infonuagique contrôlé.
+
+Étiquettes du dessin : Une IA · Une autre IA · Dossiers · confidentiels · Agent à la mode · Compte personnel · Compte professionnel · IA locale · Chez vous · IA de pointe · Service contrôlé · Collaboration · Harnais · professionnel · Garde-fous · Confidentiel
 
 ### Simplification des étapes à l'écran
 

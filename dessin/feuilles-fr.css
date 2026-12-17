@@ -1,0 +1,44 @@
+
+:is(#ex-04,#ex-05) .vue { --accent:var(--ink); --accent-texte:var(--ink) }
+#ex-04 [data-outil="0"] > g { stroke:var(--accent-2) }
+#ex-04 [data-outil="1"] > g, #ex-05 [data-papier] { stroke:var(--blue) }
+#ex-04 [data-outil="2"] > g { stroke:var(--ok) }
+#ex-04 [data-outil] > g { stroke-width:2.35 }
+#ex-04 [data-outil] > g :is(rect,circle) { stroke-width:2.1 }
+
+#ex-04 [data-ecran] > rect.fond { fill:var(--paper) }
+
+
+@media (width > 900px) {
+  .classeur { --marge:clamp(12px,1.275vw,18px) }
+  .classeur .page-plan {
+    width:100%; align-self:start; aspect-ratio:4/3;
+    grid-template-rows:var(--marge) auto var(--marge);
+  }
+  #onglets { border-bottom:0 }
+  #onglets [role=tab]:last-child { border-bottom:1px solid var(--line-2) }
+}
+
+@media (width > 700px) {
+  .planches .detail { display:flex; flex-direction:column; padding-bottom:16px }
+  .detail .vue { flex:none }
+  .detail p { margin-top:auto }
+}
+@media (width > 1200px) {
+  :is(#ex-04,#ex-05) .detail { padding-top:14px }
+  :is(#ex-04,#ex-05) .vue { margin-block:10px 12px }
+  :is(#ex-04,#ex-05) .vues { line-height:1.2 }
+  :is(#ex-04,#ex-05) li+li { margin-top:4px }
+}
+@media (900px < width <= 1200px) {
+  .classeur { grid-template-columns:24% minmax(0,1fr); gap:2% }
+  #onglets [role=tab] { padding:4px; gap:5px; min-height:50px }
+  .planches { --pad:1vw }
+  .vues { font-size:clamp(15px,1.55vw,18px); line-height:1.15 }
+  .planches .detail { padding-top:8px }
+  .planches .vue { margin-block:6px 8px }
+  #ex-04 .vue { max-width:26.5vw }
+  #ex-05 .vue { max-width:25vw }
+  .detail p { margin-bottom:3px }
+  .detail li+li { margin-top:3px }
+}
