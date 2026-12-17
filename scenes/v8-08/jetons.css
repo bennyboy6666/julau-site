@@ -1,0 +1,29 @@
+
+:root {
+  --paper: #F1EEE5;
+  --paper-2: #E9E4D6;
+  --paper-3: #DDD6C2;
+  --ink: #0E1A2B;
+  --ink-2: #1E2E44;
+  --ink-3: #4A5A72;
+  --ink-4: #7A8599;
+  --line: #C4BBA4;
+  --line-2: #A89E84;
+  --accent: #C8412A;
+  --accent-2: #A8331F;
+  --grid-op: 0.08;
+}
+:root[data-theme="noir"] {
+  --paper: #0E1420;
+  --paper-2: #18202E;
+  --paper-3: #232D3E;
+  --ink: #F4EDDB;
+  --ink-2: #D6CFBC;
+  --ink-3: #A9B3C2;
+  --ink-4: #7C8798;
+  --line: #3D4A5E;
+  --line-2: #566578;
+  --accent: #F2B35A;
+  --accent-2: #F6C478;
+  --grid-op: 0.32;
+}

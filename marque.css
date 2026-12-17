@@ -1,0 +1,39 @@
+
+:root{
+  --paper:#F1EEE5;
+  --paper-2:#E9E4D6;
+  --paper-3:#DDD6C2;
+  --ink:#0E1A2B;
+  --ink-2:#1E2E44;
+  --ink-3:#4A5A72;
+  --line:#C4BBA4;
+  --line-2:#A89E84;
+  --accent:#C8412A;
+  --accent-2:#A8331F;
+}
+html[data-theme="noir"]{
+  --paper:#0E1420;
+  --paper-2:#18202E;
+  --paper-3:#232D3E;
+  --ink:#F4EDDB;
+  --ink-2:#D6CFBC;
+  --ink-3:#A9B3C2;
+  --line:#3D4A5E;
+  --line-2:#566578;
+  --accent:#F2B35A;
+  --accent-2:#F6C478;
+}
+.hooks{position:relative}
+.hooks::before{
+  content:""; position:absolute; inset:-5px; pointer-events:none;
+  opacity:.5; color:var(--accent);
+  background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),
+    linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),
+    linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),
+    linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat;
+  background-size:11px 1.5px,1.5px 11px,11px 1.5px,1.5px 11px,
+                  11px 1.5px,1.5px 11px,11px 1.5px,1.5px 11px;
+  background-position:top left,top left,top right,top right,
+                      bottom left,bottom left,bottom right,bottom right;
+}

@@ -1,104 +1,143 @@
-# Julau Conseil · AI and process automation
+# Julau's site, version 2: the text as displayed (Dec. 16, 2026)
 
-Source : `en/index.html` (English version of v13, published Sept. 16, 2026). Static-content mirror, generated from the HTML.
-SHA-256 source : `5f0d0f10733d6ef06b37ef51e773a0eb14e0c80dd9083dfab031b9a36a94e22d`.
+## Head
 
-## Your company's sleeping knowledge, *put to work.*
+Title: Julau Conseil · AI for Quebec SMEs
+Description: AI can do far more for your operations than you think. Tell me about your biggest headaches and let's do a first real project together. First call is free.
 
-We get real work out of AI for Quebec SMEs: automated processes, tools connected to your systems that know your company, and all of it with your data staying under your control.
+## Navigation
 
-Free, no commitment. Tuesdays and Thursdays, 9 a.m. to 5 p.m. · confirmation by email
+Julau Conseil · Who am I? · Examples · Getting started · FR · 438 365-5597
 
-01 · Our services
+## Introduction
 
-## Our *services.*
+> “AI already helps me make my PowerPoints and rewrite my emails, so why would I need you?”
 
-### Process audit
+# AI can do far more for you than you think.
 
-- *Current AI use* in your teams
+It can make a **big difference** in **your operations** too. Give me a chance to show you.
 
-- Repetitive tasks, lost time, in the office and in the plant
+Tell me about **your biggest headaches** and let's do a first real project together.
 
-### Process automation
+Buttons: "Call me" (tel:+14383655597); "Write to me" (mailto:bgagne@julau.ai)
 
-- The next step: automating or improving the efficiency of the workflows found in the audit with *custom tools*, or training and education on the AI tools available on the market
+First call is **free**
 
-### AI training
+## Who am I?
 
-- Coaching your teams in *mastering AI tools*
+Benoit Gagné, Eng.
+President, Julau Conseil
 
-### Connected tools
+Revisions:
+- A: Initial release: **mechanical engineer** since 2008.
+- B: Added: 18 years of experience in plant optimization.
+- C: Added: **former director of engineering** at a company in automation and manufacturing process optimization.
+- D: Added: Julau Conseil, **AI** for Quebec SMEs.
 
-- Intelligence *connected to your existing tools*
+My strengths:
+- 1. AI · **custom-made** for you
+- 2. Business processes · **yours**
+- 3. ERPs · as needed
+- 4. Plant operations · **18 years**
+- 5. Creativity · included
 
-- No system replaced
+Title block: Title Who am I? Rev. D
 
-- Automate or simplify tasks where you already work
+## EXAMPLES
 
-### ERP modules
+Which one looks most like what goes on at your company?
 
-- Custom modules connected to your ERP (*Odoo and Zoho* in particular)
+### From your buried data to your documents
 
-### Law 25 compliant
+**Input** · Notes:
+1. Your context, unsorted.
+2. Your emails, your meetings.
+3. Your drawings, your orders.
+4. The data in your ERP.
 
-- *Local or Canadian hosting* when needed
+**AI** · Notes:
+1. The AI finds the info.
+2. It prepares your drafts.
 
-- Every transfer to an external tool agreed with you and documented
+**Output** · Notes:
+1. Your summaries: meetings, emails, projects.
+2. Your drafts: reports, quotes, invoices, purchase orders (and much more).
+3. All that's left is to **approve and send**.
 
-### Production coordination
+Drawing labels: AI · Emails · Drawings · ERP · Orders · Meetings · Hours · Summaries · Reports · Quotes · Invoices · Purchase orders · And more
 
-- Custom plant coordination tool to *optimize productivity*
+### Finding it again
 
-- *Make the plant talk*: your PLC and SCADA data, connected to your company memory
+**Before** · Notes:
+1. Drawings, documents, training material: hard to find.
+2. The designer can't find the right drawing and redraws it from scratch.
+3. The employee searches your training material, finds nothing, and ends up doing it the wrong way.
 
-### Company memory
+**After** · Notes:
+1. Everything is indexed, **easy to find** for a person or the AI.
+2. Finding the drawing, the document or the training material is easy.
+3. The employee finds the right step in a few seconds.
 
-- What your company knows, made usable by AI tools *that know you*
+Drawing labels: Index · AI · Drawing · Document · Training
 
-02 · Context
+### Hours and expenses
 
-## Your company's context, *captured, structured, connected.*
+**Before** · Notes:
+1. How many hours on this project?
+2. And the expenses, compared with the estimate?
 
-Capture the context scattered across your company (what sits in your files and in your employees’ heads, as much as what goes through meetings and email every day) and structure it into a company memory for your AI tools.
+**After** · Notes:
+1. You ask the AI.
+2. An answer **in a few seconds**, or a custom dashboard.
 
-This rich context turns standard AI tools into tools that know the company in depth, and that make all the difference in the results and the help they can bring you.
+Drawing labels: Conveyor project · Estimate · Conveyor project · AI · 48 h · of 80 h · $720 · of $900
 
-03 · Who
+### Multi-step workflows in the ERP
 
-## Benoit *Gagné.*
+**Before** · Notes:
+1. To create a project, you have to know the steps.
+2. You jump from one screen to the next.
 
-### Benoit Gagné, Eng.
+**After** · Notes:
+1. You ask your AI, or you follow a simplified workflow.
+2. **A single page**, with exactly the info you need.
+3. In the background, the AI or the custom program takes care of the ERP.
 
-President · Julau Conseil inc. · Beloeil, Quebec
+Drawing labels: ERP · 1 · 2 · 3 · 4 · ERP · AI · Project created
 
-Mechanical engineer in plant optimization from 2008 to 2026: *creative design of custom machines*, process optimization, machine automation.
+### Building your own tool
 
-Today I help Quebec SMEs get real work out of AI.
+**Before** · Notes:
+1. No software that works for you.
+2. Three or four different pieces of software.
 
-04 · Book
+**After** · Notes:
+1. Custom software, made for you.
+2. **Everything centralized** in one place.
 
-## Book 15 minutes *with Benoit.*
+Drawing labels: Drawings · Time · Costs · Custom · Our software · Drawings · Time · Costs
 
-Let's take 15 minutes together to discuss your company's potential and decide on the best next steps, together. Not sure where to start with AI? Start here.
+### Your headache
 
-By phone, free of charge. Benoit calls you. You receive the confirmation by email.
+**Before** · Notes:
+1. Do you have a headache that's holding your company back?
 
-Prefer to write? bgagne@julau.ai
+**After** · Notes:
+1. You work with Julau.
+2. The goal: your headache goes away, and your company **moves faster and makes more money**.
 
-Engineering and AI, Beloeil, Quebec.
+## Where do we start?
 
-- Services
+- **We talk**: You call me or email me and tell me where things get stuck the most. We meet afterward if we need to.
+- **Priorities**: Together, we pick a first big headache.
+- **We start a project**: A **first real project** that fixes that headache, and we get to know each other along the way!
 
-- Who
+## SO, WHAT HEADACHE DO YOU WANT TO WORK ON?
 
-- Context
+Call me or write to me, and we'll talk about it.
+- 438 365-5597 (tel:+14383655597)
+- bgagne@julau.ai (mailto:bgagne@julau.ai)
 
-- Book 15 minutes with Benoit
+## Footer
 
-- bgagne@julau.ai
-
-- 514 209-0384
-
-- Beloeil, Quebec
-
-Bouton / button : https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact
+Julau Conseil · Beloeil, Quebec · julau.ai Privacy policy

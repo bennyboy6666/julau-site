@@ -1,0 +1,29 @@
+.ligne-colis {
+  --lc-haut: var(--paper);
+  --lc-bas: var(--ink);
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2160 / 228;
+  background: var(--lc-haut);
+  color: var(--lc-bas);
+  fill: currentColor;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ligne-colis.inverse { --lc-haut: var(--ink); --lc-bas: var(--paper); }
+.lc-trait { fill: none; stroke: var(--lc-haut); stroke-width: 1.5; }
+.lc-jour { fill: var(--lc-haut); }
+.lc-accent { fill: var(--accent); }
+.lc-compact { display: none; }
+
+
+@media (max-width: 1059px) {
+  .ligne-colis { aspect-ratio: 1905 / 228; }
+}
+@media (max-width: 739px) {
+  .ligne-colis { aspect-ratio: 1266 / 228; }
+  #lc-horizon { transform: translateX(-298px); }
+  .lc-large { display: none; }
+  .lc-compact { display: inline; }
+}

@@ -1,0 +1,13 @@
+
+.gravure {width:100%;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+.gravure text {stroke:none;fill:var(--ink);text-anchor:middle;font:16px var(--f-plan);font-variant-caps:small-caps;letter-spacing:.025em}
+.gravure text.accent {stroke:none;fill:var(--accent-texte)}
+.gravure .accent,.gravure .grains {stroke:var(--accent);stroke-width:2.25}
+.gravure .fin-trait,.gravure .axe,.gravure .fantome {stroke:var(--ink-3);stroke-width:1.1}
+.gravure .axe {stroke-dasharray:12 4 2 4}
+.gravure .fantome,.incomplet {stroke-dasharray:4 4;stroke:var(--ink-3)}
+.gravure .fort {stroke-width:2.3}
+.gravure .papier {fill:var(--paper)}
+.gravure .fond {fill:var(--paper-2)}
+.gravure .plein {fill:var(--accent)}
+.gravure .reflet {stroke:var(--paper);stroke-width:1.2}

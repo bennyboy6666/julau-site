@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr-CA" data-theme="noir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Julau Conseil | Le robot araignée</title>
+  <script>
+    try {
+      if (localStorage.getItem('pinnai-theme') === 'atelier') document.documentElement.dataset.theme = 'atelier';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="jetons.css">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="atelier.css">
+</head>
+<body>
+  <header>
+    <span>Julau Conseil</span>
+    <button type="button" id="pause" aria-label="Suspendre le robot">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16m10-16v16"/><path d="M6 4v16l13-8Z"/></svg>
+    </button>
+    <button type="button" id="theme" aria-label="Thème noir" aria-pressed="false">
+      <svg class="soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/></svg>
+      <svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+    </button>
+  </header>
+  <main>
+    <div class="texte">
+      <h1>L'IA peut faire <br><em>bien plus</em> pour <br>vous que vous <br>ne le croyez.</h1>
+      <p>Laissez-moi la chance de vous le démontrer.</p>
+      <div class="appel">
+        <a href="tel:+14383655597"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-3 2c2 4 3 5 7 7l2-3 5 2v4c0 1-1 2-3 2C10 21 3 14 2 6q0-3 2-3z"/></svg>Appelez-moi</a>
+        <span>Premier appel gratuit</span>
+      </div>
+    </div>
+    <figure>
+      <svg id="scene" viewBox="0 0 1120 770" role="img" aria-labelledby="machine description">
+        <title id="machine">L'IA, le robot araignée</title>
+        <desc id="description">Au-dessus de deux convoyeurs, les trois bras du robot guident une ventouse. Elle prend une feuille de travers à gauche et la redresse. À droite, les barquettes emportent des rapports, des plans, des factures, des bons de commande et des soumissions.</desc>
+      </svg>
+    </figure>
+  </main>
+  <script src="dessin/estampe.js"></script>
+  <script src="dessin/convoyeurs.js"></script>
+  <script src="dessin/robot.js"></script>
+  <script src="dessin/cycle.js"></script>
+</body>
+</html>

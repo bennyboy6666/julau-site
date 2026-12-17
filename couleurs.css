@@ -1,0 +1,18 @@
+
+html[data-theme="noir"] .sur-papier:has(#qui),
+html[data-theme="noir"] .sur-papier:has(#commencer),
+html:not([data-theme="noir"]) .fin .feuille {
+  --paper:#F1EEE5; --ink:#0E1A2B; --paper-2:#E9E4D6; --paper-3:#DDD6C2; --ink-2:#1E2E44; --ink-3:#4A5A72; --ink-4:#7A8599;
+  --accent-texte:var(--accent-2); --line:#C4BBA4; --line-2:#A89E84; --blue:#1F3E6E; --accent:#C8412A; --accent-2:#A8331F;
+}
+html:not([data-theme="noir"]) .sur-papier:has(#qui),
+html:not([data-theme="noir"]) .sur-papier:has(#commencer) {
+  --paper:#0E1420; --ink:#F4EDDB; --paper-2:#18202E; --paper-3:#232D3E; --ink-2:#D6CFBC; --ink-3:#A9B3C2; --ink-4:#7C8798;
+  --accent-texte:var(--accent); --line:#3D4A5E; --line-2:#566578; --blue:#8EC3F2; --accent:#F2B35A; --accent-2:#F6C478;
+}
+html .sur-papier:has(#qui), html .sur-papier:has(#commencer) { background:var(--paper); color:var(--ink) }
+html[data-theme="noir"] .fin .ligne-colis { --lc-haut:#F1EEE5 }
+html:not([data-theme="noir"]) .fin .ligne-colis { --lc-haut:#0E1420 }
+html .fin.sur-encre { --aval:var(--paper); color:var(--ink) }
+
+html .sur-papier:has(#qui) strong { color:var(--accent-texte); font-weight:600 }

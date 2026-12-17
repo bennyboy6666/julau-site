@@ -1,104 +1,143 @@
-# Julau Conseil · IA et automatisation des processus
+# Le site de Julau, version 2 : le texte tel qu'affiché (généré depuis la page, 16 déc. 2026)
 
-Source : `index.html` (v13, publiée le 16 sept. 2026). Miroir du contenu statique, généré depuis le HTML.
-SHA-256 source : `cdeb0f7fbab6aabf990dc193b83030063766edca88948ee596c06799050253af`.
+## En-tête
 
-## Le savoir dormant de votre entreprise, *mis au travail.*
+Titre : Julau Conseil · L'IA pour les PME du Québec
+Description : L'IA peut faire bien plus pour vous que vous ne le croyez. Présentez-moi vos plus gros irritants et faisons un premier projet concret ensemble. Premier appel gratuit.
 
-Nous tirons du vrai travail de l'IA pour les PME du Québec : des processus automatisés, des outils branchés sur vos systèmes et qui connaissent votre entreprise, et tout cela avec vos données qui restent sous votre contrôle.
+## La barre du haut
 
-Gratuit, sans engagement. Mardis et jeudis, 9 h à 17 h · confirmation par courriel
+Julau Conseil · Qui suis-je ? · Des exemples · Pour commencer · EN · 438 365-5597
 
-01 · Nos services
+## Le haut
 
-## Nos *services.*
+> « L'AI m'aide déjà à faire mes PowerPoints et à réécrire mes courriels, pourquoi j'aurais besoin de toi ? »
 
-### Audit des processus
+# L'IA peut faire bien plus pour vous que vous ne le croyez.
 
-- L'*usage actuel de l'IA* dans vos équipes
+Elle peut faire une **grande différence** dans **vos opérations** aussi. Laissez-moi la chance de vous le démontrer.
 
-- Tâches répétitives, temps perdu, au bureau comme en usine
+Présentez-moi **vos plus gros irritants** et faisons un premier projet concret ensemble.
 
-### Automatisation des processus
+Boutons : « Appelez-moi » (tel:+14383655597) ; « Écrivez-moi » (mailto:bgagne@julau.ai)
 
-- L’étape d’après : automatisation ou amélioration de l’efficacité des flux relevés à l’audit avec *des outils sur mesure*, ou formation et éducation sur les outils IA disponibles sur le marché
+Premier appel **gratuit**
 
-### Formation IA
+## Qui suis-je ?
 
-- Accompagnement de vos équipes à la *maîtrise des outils IA*
+Benoit Gagné, ing.
+Président de Julau Conseil
 
-### Outils connectés
+Révisions :
+- A : Émission initiale : **ingénieur mécanique** depuis 2008.
+- B : Ajout : 18 ans d'expérience en optimisation d'usine.
+- C : Ajout : **ancien directeur d'ingénierie** d'une compagnie d'automatisation et d'optimisation de procédé manufacturier.
+- D : Ajout : Julau Conseil, **l'IA** pour les PME du Québec.
 
-- De l'intelligence *branchée sur vos outils existants*
+Mes forces :
+- 1. L'IA · **sur mesure** pour vous
+- 2. Les processus · **les vôtres**
+- 3. Les ERP · selon besoin
+- 4. La réalité d'une usine · **18 ans**
+- 5. La créativité · incluse
 
-- Aucun système remplacé
+Cartouche : Titre Qui suis-je ? Rév. D
 
-- Automatiser ou simplifier des tâches là où vous travaillez déjà
+## DES EXEMPLES
 
-### Modules ERP
+Lequel ressemble le plus à ce qui se passe chez vous ?
 
-- Modules sur mesure branchés sur votre ERP (*Odoo et Zoho* en particulier)
+### De vos données enfouies à vos documents
 
-### Conforme à la Loi 25
+**Entrée** · Notes :
+1. Votre contexte, en vrac.
+2. Vos courriels, vos meetings.
+3. Vos plans, vos commandes.
+4. Les données de votre ERP.
 
-- Hébergement *local ou canadien* si nécessaire
+**IA** · Notes :
+1. L'IA retrouve les infos.
+2. Elle prépare vos brouillons.
 
-- Chaque envoi vers un outil externe convenu avec vous et documenté
+**Sortie** · Notes :
+1. Vos résumés : de meeting, de courriel, de projet.
+2. Vos brouillons : rapports, soumissions, factures, bons de commande (et bien plus).
+3. Il ne reste qu'à **approuver et envoyer**.
 
-### Coordination de production
+Étiquettes du dessin : IA · Courriels · Plans · ERP · Commandes · Meetings · Heures · Résumés · Rapports · Soumissions · Factures · Bons de commande · Et plus
 
-- Outil de coordination d'usine sur mesure permettant *l'optimisation de la productivité*
+### Retrouver
 
-- *Faire parler l’usine* : vos données d’automates et de SCADA, reliées à votre mémoire d’entreprise
+**Avant** · Notes :
+1. Plans, documents, formations : difficiles à trouver.
+2. Le concepteur ne retrouve pas le bon plan, il redessine à zéro.
+3. L'employé cherche dans vos formations, ne trouve pas, puis se débrouille, mais pas de la bonne façon.
 
-### Mémoire d'entreprise
+**Après** · Notes :
+1. Tout est indexé, **facile à trouver** par l'humain ou l'IA.
+2. On retrouve facilement le plan, le document, la formation.
+3. L'employé retrouve la bonne étape en quelques secondes.
 
-- Ce que votre entreprise sait, rendu utilisable par des outils d’IA *qui vous connaissent*
+Étiquettes du dessin : Index · IA · Plan · Document · Formation
 
-02 · Contexte
+### Heures et dépenses
 
-## Le contexte de votre entreprise, *capturé, structuré, connecté.*
+**Avant** · Notes :
+1. Combien d'heures sur ce projet ?
+2. Et les dépenses, par rapport à l'estimé ?
 
-Capturer le contexte éparpillé dans votre entreprise (ce qui dort dans vos fichiers et dans les têtes de vos employés, comme ce qui passe chaque jour en réunion et par courriel) et le structurer en mémoire d’entreprise pour vos outils IA.
+**Après** · Notes :
+1. Vous le demandez à l'IA.
+2. Réponse **en quelques secondes**, ou tableau de bord sur mesure.
 
-Ce contexte riche transforme les outils d'IA standards en outils qui connaissent l'entreprise en profondeur, et qui font toute la différence dans le résultat et l'aide qu'ils peuvent vous apporter.
+Étiquettes du dessin : Projet convoyeur · Estimé · Projet convoyeur · IA · 48 h · sur 80 h · 720 $ · sur 900 $
 
-03 · Qui
+### Les flux à plusieurs étapes dans l'ERP
 
-## Benoit *Gagné.*
+**Avant** · Notes :
+1. Pour ouvrir un projet, il faut connaître le chemin.
+2. On saute d'un écran à l'autre.
 
-### Benoit Gagné, ing.
+**Après** · Notes :
+1. Vous demandez à votre IA, ou vous suivez un flux simplifié.
+2. **Une seule page**, avec exactement l'info dont vous avez besoin.
+3. En arrière, l'IA ou le programme sur mesure s'occupe de l'ERP.
 
-Président · Julau Conseil inc. · Beloeil (Québec)
+Étiquettes du dessin : ERP · 1 · 2 · 3 · 4 · ERP · IA · Projet créé
 
-Ingénieur mécanique en optimisation d'usine de 2008 à 2026 : *conception créative de machines sur mesure*, optimisation des procédés, automatisation des machines.
+### Créer son propre outil
 
-J'aide aujourd'hui les PME du Québec à tirer du vrai travail de l'IA.
+**Avant** · Notes :
+1. Pas de logiciel qui fonctionne pour vous.
+2. Trois ou quatre logiciels différents.
 
-04 · Réserver
+**Après** · Notes :
+1. Un logiciel sur mesure pour vous.
+2. **Tout centralisé** à la même place.
 
-## Réserver 15 minutes *avec Benoit.*
+Étiquettes du dessin : Plans · Temps · Coûts · Sur mesure · Notre logiciel · Plans · Temps · Coûts
 
-Prenons un 15 minutes ensemble pour discuter du potentiel de votre entreprise et déterminer les meilleures prochaines étapes d'avancement ensemble. Vous savez pas par où commencer dans l'AI, c'est ici.
+### Votre irritant
 
-Par téléphone, Benoit vous appelle. Sans frais. Vous recevez la confirmation par courriel.
+**Avant** · Notes :
+1. Vous avez un irritant qui retient votre compagnie ?
 
-Vous préférez écrire ? bgagne@julau.ai
+**Après** · Notes :
+1. Vous faites affaire avec Julau.
+2. Le but : votre irritant disparaît, et votre compagnie **va plus vite et fait plus d'argent**.
 
-Ingénierie et IA, Beloeil (Québec).
+## Par où commencer ?
 
-- Services
+- **On se parle** : Vous m'appelez ou me contactez par courriel, et me racontez ce qui accroche le plus. On se rencontre après s'il le faut.
+- **Priorisation** : On choisit ensemble un premier gros irritant.
+- **On part un projet** : Un **premier projet concret** qui règle cet irritant, tout en apprenant à se connaître !
 
-- Qui
+## ALORS, QUEL EST VOTRE IRRITANT À TRAVAILLER ?
 
-- Contexte
+Appelez-moi ou écrivez-moi, et on en discute.
+- 438 365-5597 (tel:+14383655597)
+- bgagne@julau.ai (mailto:bgagne@julau.ai)
 
-- 15 minutes avec Benoit
+## Le pied de page
 
-- bgagne@julau.ai
-
-- 514 209-0384
-
-- Beloeil (Québec)
-
-Bouton / button : https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact
+Julau Conseil · Beloeil (Québec) · julau.ai Politique de confidentialité

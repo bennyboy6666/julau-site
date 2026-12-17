@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr-CA" data-theme="noir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Julau Conseil | Le plateau flexible</title>
+  <script>
+    try {
+      if (localStorage.getItem('pinnai-theme') === 'atelier') document.documentElement.dataset.theme = 'atelier';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="pinnai.css">
+  <link rel="stylesheet" href="atelier.css">
+</head>
+<body>
+  <header>
+    <span class="maison">Julau Conseil</span>
+    <button type="button" id="pause" aria-label="Mettre l’animation en pause">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16M16 4v16"/><path d="M6 4v16l13-8z"/></svg>
+    </button>
+    <button type="button" id="theme" class="tglt" aria-label="Thème noir" aria-pressed="false">
+      <svg viewBox="0 0 24 24" class="sun" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M4 20l2.4-2.4M17.6 6.4 20 4"/></svg>
+      <svg viewBox="0 0 24 24" class="moon" aria-hidden="true"><path d="M21.5 13.4A9.6 9.6 0 1 1 10.6 2.5a7.8 7.8 0 0 0 10.9 10.9Z"/></svg>
+    </button>
+  </header>
+  <main>
+    <div class="promesse">
+      <h1>L'IA peut faire <br><em>bien plus</em> pour <br>vous que vous <br>ne le croyez.</h1>
+      <p>Laissez-moi la chance de vous le démontrer.</p>
+      <div class="appel">
+        <a href="tel:+14383655597"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 2.5h4l2 5.3-3 2.1c1.8 3.5 3.5 5.2 7 7l2.3-3 5.2 2V20q0 2-3.4 1.7C10 20.8 3 14 2.3 5.8 2 2.5 4 2.5 4 2.5Z"/></svg>Appelez-moi</a>
+        <span>Premier appel gratuit</span>
+      </div>
+    </div>
+    <figure>
+      <svg id="scene" viewBox="0 0 1120 714" role="img" aria-labelledby="titre desc">
+        <title id="titre">Le plateau flexible de L'IA</title>
+        <desc id="desc">Courriels, photos et feuilles de calcul arrivent en vrac sur le plateau vibrant. La caméra repère une feuille à plat. Le bras SCARA la saisit et la dépose à droite, où s’alignent les plans, les bons de commande, les soumissions, les factures et les rapports.</desc>
+      </svg>
+    </figure>
+  </main>
+  <script src="dessin/encres.js"></script>
+  <script src="dessin/atelier.js"></script>
+  <script src="dessin/scara.js"></script>
+  <script src="dessin/cycle.js"></script>
+</body>
+</html>

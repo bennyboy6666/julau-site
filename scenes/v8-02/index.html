@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr-CA" data-theme="noir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julau Conseil | Le dévracage</title>
+  <script>
+    try {
+      if (localStorage.getItem('pinnai-theme') === 'atelier') document.documentElement.dataset.theme = 'atelier';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="jetons.css">
+  <link rel="stylesheet" href="atelier.css">
+  <script defer src="dessin/gravure.js"></script>
+  <script defer src="dessin/papiers.js"></script>
+  <script defer src="dessin/poste.js"></script>
+  <script defer src="dessin/robot.js"></script>
+  <script defer src="dessin/cycle.js"></script>
+</head>
+<body>
+  <header>
+    <span>Julau Conseil</span>
+    <div class="regle" aria-hidden="true"></div>
+    <button id="pause" type="button" aria-label="Mettre l’animation en pause" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h3v16h-3zM14.5 4h3v16h-3z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 20 12 6 21Z"/></svg>
+    </button>
+    <button id="theme" type="button" aria-label="Thème noir" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M4 4l2.3 2.3m11.4 11.4L20 20M1 12h3m16 0h3M4 20l2.3-2.3M17.7 6.3 20 4"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.2 13A9.3 9.3 0 1 1 11 2.8 8.3 8.3 0 0 0 21.2 13Z"/></svg>
+    </button>
+  </header>
+  <main>
+    <div class="promesse">
+      <h1>L'IA peut faire <em>bien plus</em> pour vous que vous ne le croyez.</h1>
+      <p>Laissez-moi la chance de vous le démontrer.</p>
+      <div class="appel">
+        <a href="tel:+14383655597"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.7 3h3.1l2.3 5.4-2.3 2.2a15.8 15.8 0 0 0 5.6 5.6l2.2-2.3 5.4 2.3v3.1c0 1.1-.8 1.9-1.9 1.8C10.3 20.4 3.6 13.7 2.9 4.9 2.8 3.8 3.6 3 4.7 3Z"/></svg>Appelez-moi</a>
+        <span>Premier appel gratuit</span>
+      </div>
+    </div>
+    <figure>
+      <svg id="scene" viewBox="0 0 1390 730" role="img" aria-labelledby="titre description">
+        <title id="titre">Le dévracage</title>
+        <desc id="description">Une caméra 3D repère une feuille dans le bac de données en vrac. Le bras de L'IA la soulève et la redresse. Le convoyeur aligne quatre feuilles à la fois. Les plans, la soumission, la facture, le bon de commande et le rapport y passent à tour de rôle.</desc>
+        <defs id="matrices"></defs>
+        <g id="poste"></g>
+      </svg>
+    </figure>
+  </main>
+  <script>
+    const theme = document.getElementById('theme');
+    const racine = document.documentElement;
+    theme.setAttribute('aria-pressed', racine.dataset.theme === 'noir');
+    theme.addEventListener('click', () => {
+      const noir = racine.dataset.theme !== 'noir';
+      racine.dataset.theme = noir ? 'noir' : 'atelier';
+      theme.setAttribute('aria-pressed', noir);
+      try { localStorage.setItem('pinnai-theme', racine.dataset.theme) } catch {}
+    });
+  </script>
+</body>
+</html>

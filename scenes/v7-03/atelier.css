@@ -1,0 +1,86 @@
+* { box-sizing:border-box }
+:root {
+  --serif:"IBM Plex Serif",serif;
+  --sans:"IBM Plex Sans",sans-serif;
+  --n:var(--ink); --b:var(--paper);
+  --grain:url(dessin/grain-atelier.png); --grille:.08;
+  --corps:min(92vw,1460px);
+}
+:root[data-theme="noir"] {
+  --n:var(--paper); --b:var(--ink);
+  --grain:url(dessin/grain-noir.png); --grille:.32;
+}
+body { margin:0; background:var(--paper); color:var(--ink); font:400 16px var(--serif) }
+body::before,body::after { content:""; position:fixed; inset:0; pointer-events:none }
+body::before {
+  opacity:var(--grille); z-index:-1;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:46px 46px;
+}
+body::after { background-image:var(--grain); opacity:.7 }
+h1,p,figure { margin:0 }
+header,main { width:var(--corps); margin:auto }
+header { display:flex; align-items:center; gap:10px; min-height:92px; border-bottom:1px solid var(--line-2) }
+.marque { display:flex; align-items:center; margin-right:auto; gap:19px; font-weight:500; font-size:21px; letter-spacing:-.02em }
+.marque svg { height:39px; fill:var(--ink) }
+.marque rect { fill:var(--accent) }
+button,.contact a { display:inline-flex; align-items:center; justify-content:center; border-radius:2px; cursor:pointer; color:inherit }
+button { position:relative; width:44px; height:44px; padding:0; background:var(--paper); border:1px solid var(--line-2) }
+button svg,.contact svg { width:20px; height:20px; stroke:currentColor; stroke-width:1.7; fill:none }
+button svg { position:absolute; transition:transform .35s,opacity .2s }
+button:hover { border-color:var(--ink); color:var(--accent) }
+button[hidden],.arret,.pause .marche { display:none }
+.pause .arret { display:block }
+.marche { stroke-width:3.2 }
+.lune,[data-theme="noir"] .soleil { transform:rotate(90deg) scale(.5); opacity:0 }
+[data-theme="noir"] .lune { transform:none; opacity:1 }
+:focus-visible { outline:3px solid var(--accent); outline-offset:4px }
+main {
+  min-height:calc(100svh - 92px); padding:4vh 0 7vh;
+  display:grid; grid-template-columns:36.5% 62.5%; justify-content:space-between; align-items:center;
+}
+.texte { padding-bottom:1.8vw }
+h1 { width:6.65em; font-size:min(4.58vw,72px); font-weight:400; line-height:1.05; letter-spacing:-.044em }
+em { color:var(--accent); letter-spacing:-.06em; white-space:nowrap }
+.invitation { font-size:min(1.88vw,30px); width:14.3em; line-height:1.27; letter-spacing:-.022em; margin-top:min(1.65vw,28px) }
+.contact { margin-top:min(2.75vw,44px); display:flex; align-items:center; flex-wrap:wrap; gap:22px; font:500 clamp(13px,1vw,16px) var(--sans) }
+.contact a {
+  padding:0 1.48em; gap:12px; min-height:56px; background:var(--ink); color:var(--paper); font-weight:600;
+  font-size:clamp(16px,1.23vw,19px); text-decoration:none; box-shadow:5px 5px 0 var(--accent);
+  transition:transform .16s,box-shadow .16s;
+}
+.contact a:hover { transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--accent) }
+.contact a:active { transform:translate(3px,3px); box-shadow:2px 2px 0 var(--accent) }
+figure { position:relative; min-width:0 }
+#affiche { display:block; width:100%; --a:var(--accent); --i:var(--ink); --p:var(--paper) }
+.document { font:600 40px var(--sans); letter-spacing:-.035em; fill:var(--n) }
+@media(max-width:1090px) {
+  .contact { gap:15px }
+  .contact a { padding:0 1em; min-height:50px; gap:8px }
+}
+@media(max-width:930px) {
+  :root { --corps:min(calc(100vw - 40px),620px) }
+  header { min-height:72px; gap:8px }
+  .marque { font-size:18px; gap:15px }
+  .marque svg { height:33px }
+  main { display:block; min-height:0; padding:clamp(22px,4.8vw,36px) 0 32px }
+  .texte { padding:0 }
+  h1 { font-size:min(10.58vw,62px); line-height:1.055 }
+  .invitation { font-size:min(5.1vw,26px); margin-top:15px }
+  .contact { margin-top:22px; gap:20px; font-size:13px }
+  .contact a { padding:0 1.1em; min-height:50px }
+  figure { margin-top:clamp(32px,8vw,46px) }
+  #affiche { width:104%; margin:0 -2% }
+}
+@media(min-width:600px) and (max-width:930px) {
+  h1 { width:auto; font-size:min(8vw,55px); text-wrap:balance }
+  .invitation { width:auto; font-size:min(3.8vw,24px) }
+  figure { margin-top:32px }
+}
+@media(max-width:370px) {
+  :root { --corps:calc(100vw - 28px) }
+  .contact { gap:14px; font-size:12px }
+  .contact a { padding:0 12px; font-size:15px }
+  .marque { gap:12px }
+}
+@media(prefers-reduced-motion:reduce) { * { transition:none!important } }

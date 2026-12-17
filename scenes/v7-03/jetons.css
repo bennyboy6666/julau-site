@@ -1,0 +1,19 @@
+
+:root {
+  --paper: #F1EEE5;
+  --ink: #0E1A2B;
+  --ink-3: #4A5A72;
+  --accent: #C8412A;
+  --accent-2: #A8331F;
+  --line: #C4BBA4;
+  --line-2: #A89E84;
+}
+html[data-theme="noir"] {
+  --paper: #0E1420;
+  --ink: #F4EDDB;
+  --ink-3: #A9B3C2;
+  --accent: #F2B35A;
+  --accent-2: #F6C478;
+  --line: #3D4A5E;
+  --line-2: #566578;
+}

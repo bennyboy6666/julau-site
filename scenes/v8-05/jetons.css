@@ -1,0 +1,51 @@
+
+:root {
+  --atelier-paper: #F1EEE5;
+  --atelier-paper2: #E9E4D6;
+  --atelier-paper3: #DDD6C2;
+  --atelier-ink: #0E1A2B;
+  --atelier-ink2: #1E2E44;
+  --atelier-ink3: #4A5A72;
+  --atelier-ink4: #7A8599;
+  --atelier-line: #C4BBA4;
+  --atelier-line2: #A89E84;
+  --atelier-accent: #C8412A;
+  --atelier-accent2: #A8331F;
+  --noir-paper: #0E1420;
+  --noir-paper2: #18202E;
+  --noir-paper3: #232D3E;
+  --noir-ink: #F4EDDB;
+  --noir-ink2: #D6CFBC;
+  --noir-ink3: #A9B3C2;
+  --noir-ink4: #7C8798;
+  --noir-line: #3D4A5E;
+  --noir-line2: #566578;
+  --noir-accent: #F2B35A;
+  --noir-accent2: #F6C478;
+}
+:root[data-theme="atelier"] {
+  --paper: var(--atelier-paper);
+  --paper-2: var(--atelier-paper2);
+  --paper-3: var(--atelier-paper3);
+  --ink: var(--atelier-ink);
+  --ink-2: var(--atelier-ink2);
+  --ink-3: var(--atelier-ink3);
+  --ink-4: var(--atelier-ink4);
+  --line: var(--atelier-line);
+  --line-2: var(--atelier-line2);
+  --accent: var(--atelier-accent);
+  --accent-2: var(--atelier-accent2);
+}
+:root[data-theme="noir"] {
+  --paper: var(--noir-paper);
+  --paper-2: var(--noir-paper2);
+  --paper-3: var(--noir-paper3);
+  --ink: var(--noir-ink);
+  --ink-2: var(--noir-ink2);
+  --ink-3: var(--noir-ink3);
+  --ink-4: var(--noir-ink4);
+  --line: var(--noir-line);
+  --line-2: var(--noir-line2);
+  --accent: var(--noir-accent);
+  --accent-2: var(--noir-accent2);
+}

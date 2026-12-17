@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.8 24 41.2 64" role="img" aria-label="Julau Conseil">
+  <!-- Logo de Julau Conseil : le J d'IBM Plex Serif 700 (vectorisé depuis la police de julau.ai) et son filet.
+       Même dessin que le site et la carte : <text x="62" y="76" text-anchor="end" font-size="66">J</text>
+       + <rect x="65" y="24" width="5" height="64"/>, recadré sur l'encre. Encre = ink, filet = accent. -->
+  <path fill="#0E1A2B" d="M39.56 76.79Q34.08 76.79 31.48 74.68Q28.87 72.57 28.87 69.27Q28.87 67.22 30.19 65.67Q31.51 64.12 34.02 64.12Q36.13 64.12 37.48 65.37Q38.83 66.63 38.83 68.54Q38.83 69.86 38.37 70.79Q37.91 71.71 37.18 72.11V72.44Q37.71 72.57 38.27 72.63Q38.83 72.7 39.36 72.7Q41.8 72.7 43.06 71.18Q44.31 69.66 44.31 65.97V34.29H38.04V29.93H59.62V34.29H55V62.47Q55 65.64 54.18 68.28Q53.35 70.92 51.51 72.8Q49.66 74.68 46.72 75.74Q43.78 76.79 39.56 76.79Z"/>
+  <rect fill="#C8412A" x="65" y="24" width="5" height="64"/>
+</svg>

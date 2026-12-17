@@ -1,108 +1,326 @@
 <!doctype html>
-<html lang="en" data-theme="noir"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Julau Conseil · AI and process automation</title>
-<meta name="description" content="Julau Conseil: process audit and automation, AI training, connected tools, ERP modules (Odoo, Zoho) and production coordination for Quebec SMEs. Your data under your control. Book 15 minutes.">
-<link rel="canonical" href="https://julau.ai/en/">
-<link rel="alternate" hreflang="en" href="https://julau.ai/en/">
-<link rel="alternate" hreflang="fr" href="https://julau.ai/">
-<link rel="alternate" hreflang="x-default" href="https://julau.ai/">
-<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../site.css">
-<link rel="stylesheet" href="../v13-anim.css">
-<script>(function(){try{var t=localStorage.getItem('julau-theme');document.documentElement.setAttribute('data-theme',(t==='noir'||t==='atelier')?t:'noir')}catch(_){document.documentElement.setAttribute('data-theme','noir')}})();</script>
-<style>
-/* v13 · la version simple (COMMENTAIRES-BENOIT-2026-09-15.md) : hero tranché, sept tuiles égales, le fond, qui, réserver. */
-.sv p{font-size:14.5px}
-section{padding:clamp(56px,7vw,92px) 0}
-.sept .sv{padding:22px 22px 20px}
-.sept .sv h3{font-size:19px;margin-bottom:8px}
-.fp{width:180px;height:180px}@media(max-width:640px){.fp{width:150px;height:150px}}
-@media(min-width:641px){.f{grid-template-columns:180px 1fr}}
-</style>
-</head><body>
+<html lang="en-CA" data-theme="noir">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Julau Conseil · AI for Quebec SMEs</title>
+  <meta name="description" content="AI can do far more for your operations than you think. Tell me about your biggest headaches and let's do a first real project together. First call is free.">
+  <link rel="canonical" href="https://julau.ai/en/">
+  <link rel="alternate" hreflang="fr" href="https://julau.ai/">
+  <link rel="alternate" hreflang="x-default" href="https://julau.ai/">
+  <link rel="alternate" hreflang="en" href="https://julau.ai/en/">
+  <script>
+    try {
+      if (localStorage.getItem('pinnai-theme') === 'atelier') document.documentElement.dataset.theme = 'atelier';
+    } catch {}
+  </script>
+  <link rel="icon" href="../julau-monogramme.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="../pinnai.css">
+  <link rel="stylesheet" href="../dessin/planches.css">
+  <link rel="stylesheet" href="../bandes/13-02/bande.css">
+  <link rel="stylesheet" href="../accueil.css">
+  <link rel="stylesheet" href="../couleurs.css?v=5">
+  <script src="../scene.js"></script>
+  <script defer src="../dessin/croquis.js"></script>
+  <script defer src="../dessin/exemples-en.js"></script>
+  <script defer src="../feuilles.js"></script>
+</head>
+<body id="haut">
+  <svg width="0" height="0" aria-hidden="true" class="outils">
+    <defs>
+      <path id="combine" d="M4 3h4l2.2 5.5-2.6 2.4a14 14 0 0 0 5.5 5.5l2.4-2.6L21 16v4a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1Z"/>
+      <path id="enveloppe" d="M2 5H22V19H2ZM2 5L12 13 22 5"/>
+      <path id="revision" d="M13.5 2 25.5 23.5H1.5Z"/>
+      <path id="gauche" d="M20 12H4m7-7-7 7 7 7"/>
+      <path id="droite" d="M4 12H20m-7-7 7 7-7 7"/>
+      <g id="crayon" transform="rotate(-52)">
+          <path class="papier" d="M0 0 12-4H70L73-2V2L70 4H12Z"/>
+          <path class="plein" d="M12-4H61V4H12L14 0ZM0 0 6-2V2Z"/>
+          <path class="fin-trait" d="M62-4v8m3-8v8"/><path class="reflet" d="M16-1H58"/>
+        </g>
+    </defs>
+  </svg>
+  <header>
+    <div class="large barre">
+      <a href="#haut" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="28.8 24 41.2 64" class="lm" aria-hidden="true">
 
-<header class="nav"><div class="wrap ni">
-<a href="#" class="logo"><svg class="lm" viewBox="0 0 100 100" aria-label="J"><text x="62" y="76" text-anchor="end" font-size="66">J</text><rect x="65" y="24" width="5" height="64"/></svg>Julau Conseil</a>
-<nav class="nl"><a href="#services" class="hs">01 Services</a><a href="#fond" class="hs">02 Context</a><a href="#qui" class="hs">03 Who</a>
-<a href="../" class="lang" hreflang="fr" lang="fr">FR</a>
-<button class="tglt" id="themeToggle" aria-label="Switch between light and dark theme" title="Switch theme">
-  <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-  <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-</button>
-<a href="https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact" class="btn b1" rel="noopener">15 minutes <svg class="ar" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></nav>
-</div></header>
+  <path d="M39.56 76.79Q34.08 76.79 31.48 74.68Q28.87 72.57 28.87 69.27Q28.87 67.22 30.19 65.67Q31.51 64.12 34.02 64.12Q36.13 64.12 37.48 65.37Q38.83 66.63 38.83 68.54Q38.83 69.86 38.37 70.79Q37.91 71.71 37.18 72.11V72.44Q37.71 72.57 38.27 72.63Q38.83 72.7 39.36 72.7Q41.8 72.7 43.06 71.18Q44.31 69.66 44.31 65.97V34.29H38.04V29.93H59.62V34.29H55V62.47Q55 65.64 54.18 68.28Q53.35 70.92 51.51 72.8Q49.66 74.68 46.72 75.74Q43.78 76.79 39.56 76.79Z"/>
+  <rect x="65" y="24" width="5" height="64"/>
+</svg>Julau Conseil</a>
+      <nav aria-label="Main navigation">
+        <span aria-hidden="true">·</span> <a href="#qui">Who am I?</a> <span aria-hidden="true">·</span>
+        <a href="#exemples">Examples</a> <span aria-hidden="true">·</span>
+        <a href="#commencer">Getting started</a> <span aria-hidden="true">·</span>
+        <a class="langue" href="../" hreflang="fr" lang="fr">FR</a>
+      </nav>
+      <a class="contact" href="tel:+14383655597"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#combine"/></svg>438 365-5597</a>
+      <button id="pause" type="button" aria-label="Pause the animation" aria-pressed="false" disabled>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/><path d="M6 4 19 12 6 20Z"/></svg>
+      </button>
+      <button id="theme" type="button" class="tglt" aria-label="Dark theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M4 20l2.4-2.4M17.6 6.4 20 4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <div class="sur-papier">
+      <section class="large haut" aria-labelledby="promesse">
+        <div class="message">
+          <blockquote>“AI already helps me make my PowerPoints and rewrite my emails, so why would I need you?”</blockquote>
+          <h1 id="promesse">AI can do <span><em class="em">far more</em> for you</span> <span>than you think.</span></h1>
+          <p class="invitation">It can make a <strong>big difference</strong> in <strong>your operations</strong> too. Give me a chance to show you.</p>
+          <p>Tell me about <strong>your biggest headaches</strong> and let's do a first real project together.</p>
+          <div class="appel"><a href="tel:+14383655597"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#combine"/></svg>Call me</a> <a class="second" href="mailto:bgagne@julau.ai"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#enveloppe"/></svg>Write to me</a> <span>First call is <strong>free</strong></span></div>
+        </div>
+        <iframe id="scene" title="From unsorted data to documents ready for review" tabindex="-1"></iframe>
+      </section>
+    </div>
+    <div class="sur-papier">
+      <section class="feuille profil" id="qui" aria-labelledby="titre-qui">
+        <div class="page-plan hooks">
+          <div class="cadre assemblage">
+            <div class="cartouche">
+              <div class="titre"><span class="champ">Title</span><h2 id="titre-qui">Who am I?</h2></div>
+              <div><span class="champ">Rev.</span><span class="folio">D</span></div>
+            </div>
+            <div class="identite">
+              <h3>Benoit Gagné, Eng.</h3>
+              <p>President, Julau Conseil</p>
+            </div>
+            <svg class="portrait" viewBox="0 0 340 270" role="img" aria-label="Portrait of Benoit Gagné. The five balloons point to the item numbers in My strengths.">
+              <defs>
+                <clipPath id="rond"><circle cx="125" cy="125" r="92"/></clipPath>
+                <marker id="point" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5"><circle cx="3" cy="3" r="3"/></marker>
+              </defs>
+              <image href="../portrait.webp" x="33" y="33" width="184" height="184" clip-path="url(#rond)"/>
+              <circle class="contour" cx="125" cy="125" r="92"/>
+              <path class="axes" d="M125 6V31M125 219V244M6 125H31M219 125H244"/>
+              <g class="rep"><path d="M205 79.6 229 70H293"/><circle cx="306" cy="70" r="13"/><text x="306" y="70">1</text></g>
+              <g class="rep"><path d="M216 111.5 241 104H293"/><circle cx="306" cy="104" r="13"/><text x="306" y="104">2</text></g>
+              <g class="rep"><path d="M216 138.5 241 138H293"/><circle cx="306" cy="138" r="13"/><text x="306" y="138">3</text></g>
+              <g class="rep"><path d="M209 162.5 236 172H293"/><circle cx="306" cy="172" r="13"/><text x="306" y="172">4</text></g>
+              <g class="rep"><path d="M195 184.7 222 206H293"/><circle cx="306" cy="206" r="13"/><text x="306" y="206">5</text></g>
+            </svg>
+            <table class="revisions" aria-label="Revisions">
+              <thead><tr><th scope="col">Rev.</th> <th scope="col" aria-label="Change"></th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span class="tri"><svg viewBox="0 0 27 25" aria-hidden="true"><use href="#revision"/></svg>A</span></th> <td>Initial release: <strong>mechanical engineer</strong> since 2008.</td>
+                <tr><th scope="row"><span class="tri"><svg viewBox="0 0 27 25" aria-hidden="true"><use href="#revision"/></svg>B</span></th> <td>Added: 18 years of experience in plant optimization.</td>
+                <tr><th scope="row"><span class="tri"><svg viewBox="0 0 27 25" aria-hidden="true"><use href="#revision"/></svg>C</span></th> <td>Added: <strong>former director of engineering</strong> at a company in automation and manufacturing process optimization.</td>
+                <tr><th scope="row"><span class="tri"><svg viewBox="0 0 27 25" aria-hidden="true"><use href="#revision"/></svg>D</span></th> <td>Added: Julau Conseil, <strong>AI</strong> for Quebec SMEs.</td>
+              </tbody>
+            </table>
+            <table class="nomenclature">
+              <caption>My strengths</caption>
+              <thead><tr><th scope="col">Item</th> <th scope="col">Description</th> <th scope="col">Qty</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span>1</span></th> <td>AI</td> <td><strong>custom-made</strong> for you</td>
+                <tr><th scope="row"><span>2</span></th> <td>Business processes</td> <td><strong>yours</strong></td>
+                <tr><th scope="row"><span>3</span></th> <td>ERPs</td> <td>as needed</td>
+                <tr><th scope="row"><span>4</span></th> <td>Plant operations</td> <td><strong>18 years</strong></td>
+                <tr><th scope="row"><span>5</span></th> <td>Creativity</td> <td>included</td>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="sur-papier">
+      <section class="feuille exemples" id="exemples" aria-labelledby="titre-exemples">
+        <div class="entete-exemples">
+          <h2 class="meta" id="titre-exemples">EXAMPLES</h2>
+          <p>Which one looks most like what goes on <em class="em">at your company?</em></p>
+        </div>
+        <div class="classeur">
+          <div id="onglets" role="tablist" aria-labelledby="titre-exemples"></div>
+          <template id="modele-cartouche">
+            <footer class="cartouche">
+              <span class="brand">Julau Conseil</span>
+              <div class="titre"><span class="champ">Title</span></div>
+              <div class="pagination"><span class="champ">Sheet</span><span class="folio"></span></div>
+            </footer>
+          </template>
+          <div class="page-plan hooks">
+            <div class="cadre planches" aria-live="polite">
+              <div class="navigation">
+                <button type="button" id="precedent" aria-label="Previous example"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#gauche"/></svg></button>
+                <button type="button" id="suivant" aria-label="Next example"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#droite"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="sur-papier">
+      <section class="feuille debut" id="commencer" aria-labelledby="debut">
+        <h2 id="debut">Where do we <em class="em">start?</em></h2>
+        <ol class="etapes">
+            <li>
+              <div data-poste="appel"></div>
+              <h3>We talk</h3>
+              <p>You call me or email me and tell me where things get stuck the most. We meet afterward if we need to.</p>
+            </li>
+            <li>
+              <div data-poste="choix"></div>
+              <h3>Priorities</h3>
+              <p>Together, we pick a first big headache.</p>
+            </li>
+            <li>
+              <div data-poste="projet"></div>
+              <h3>We start a project</h3>
+              <p>A <strong>first real project</strong> that fixes that headache, and we get to know each other along the way!</p>
+            </li>
+        </ol>
+      </section>
+    </div>
+    <section class="fin sur-encre" aria-labelledby="question">
+      <svg class="ligne-colis" viewBox="-360 0 2160 228" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <g id="lc-lettre">
+        <path d="M-23-15H23V15H-23Z"/>
+        <path class="lc-trait" stroke-width="2" d="M-21-13 0 3 21-13M-21 13-7-2M21 13 7-2"/>
+      </g>
+      <g id="lc-carton">
+        <path d="M0 0h42v28H0Z"/>
+        <path class="lc-trait" d="M1 27V1h40v26Z"/>
+        <path class="lc-jour" d="M17 1h8v9l-4-2-4 2ZM6 20h9v3H6Z"/>
+      </g>
+      <g id="lc-galet">
+        <circle class="lc-trait" r="5.5"/><circle class="lc-jour" r="1.7"/>
+      </g>
+      <g id="lc-rangee">
+        <use href="#lc-galet"/><use href="#lc-galet" x="19"/><use href="#lc-galet" x="38"/><use href="#lc-galet" x="57"/>
+      </g>
+      <g id="lc-roue">
+        <circle r="19"/>
+        <g class="lc-trait">
+          <circle r="16.5"/><circle r="10"/><circle r="4"/>
+          <path d="M0-10v6M0 4v6M-10 0h6M4 0h6M-7-7l4 4M3 3l4 4M-7 7l4-4M3-3l4-4"/>
+        </g>
+      </g>
+      <path id="lc-stries" class="lc-trait" d="M0 10 7 0M6 10 13 0M12 10 19 0M18 10 25 0M24 10 31 0M30 10 37 0M36 10 43 0M42 10 49 0"/>
 
-<section class="hero"><div class="wrap">
-  <div class="h-meta v13-rv"><span>AI</span><span class="s"></span><span>Process automation</span><span class="s"></span><span>Quebec SMEs</span></div>
-  <h1 class="ht v13-rv d1">Your company's sleeping knowledge, <span class="em">put to work.</span></h1>
-<p class="hs v13-rv d2">We get real work out of AI for Quebec SMEs: automated processes, tools connected to your systems that know your company, and all of it with your data staying under your control.</p>
-  <div class="hc v13-rv d3">
-    <a href="https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact" class="btn b1 rouille" rel="noopener">Book 15 minutes <svg class="ar" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-    <div class="dispo"><b>Free, no commitment.</b><br>Tuesdays and Thursdays, 9 a.m. to 5 p.m. · confirmation by email</div>
-  </div>
-</div></section>
+      <g id="lc-tremie">
+        <use href="#lc-lettre" transform="translate(62 81) rotate(26)"/>
+        <path d="M0 205h50v-5h25v-9h20v-37h7v29l27-28h31l16 15h28v120H0Z"/>
+        <path d="M9 155 144 20l8 8-5 5 17 96 24 24-31 31-24-24-109-3-7 6Z"/>
+        <path class="lc-trait" d="M16 156 145 27M28 154 144 38M35 151l101 4 20-20-15-89M130 163l36-36M82 196h67m-87 8h58"/>
+        <path class="lc-jour" d="M44 146 138 52l-8 17-73 77ZM138 78l11 54-6 6Z"/>
+        <path class="lc-trait" d="M68 144h64m-58-6h54m-48-6h44m-38-6h34m-28-6h24m-18-6h14"/>
+        <use href="#lc-roue" transform="translate(155 176) scale(.8)"/>
+      </g>
 
-<section class="plein" id="services"><div class="wrap">
-  <div class="v13-rv"><div class="sn">01 · Our services</div>
-  <h2 class="st">Our <span class="em">services.</span></h2></div>
-  <div class="sept">
-    <div class="sv v13-rv d1"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-6"/></svg></div><h3>Process audit</h3></div>
-      <ul><li><span class="em">Current AI use</span> in your teams</li><li>Repetitive tasks, lost time, in the office and in the plant</li></ul></div>
-    <div class="sv v13-rv d2"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><path d="M12 3v4M5 8l3 3M19 8l-3 3M4 20h16M7 20a5 5 0 0 1 10 0"/></svg></div><h3>Process automation</h3></div>
-      <ul><li>The next step: automating or improving the efficiency of the workflows found in the audit with <span class="em">custom tools</span>, or training and education on the AI tools available on the market</li></ul></div>
-    <div class="sv v13-rv d3"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4"/></svg></div><h3>AI training</h3></div>
-      <ul><li>Coaching your teams in <span class="em">mastering AI tools</span></li></ul></div>
-    <div class="sv v13-rv d4"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><h3>Connected tools</h3></div>
-      <ul><li>Intelligence <span class="em">connected to your existing tools</span></li><li>No system replaced</li><li>Automate or simplify tasks where you already work</li></ul></div>
-    <div class="sv v13-rv d1"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M17.5 14v7M14 17.5h7"/></svg></div><h3>ERP modules</h3></div>
-      <ul><li>Custom modules connected to your ERP (<span class="em">Odoo and Zoho</span> in particular)</li></ul></div>
-    <div class="sv v13-rv d2"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><path d="M12 21s7-3.5 7-9V6l-7-3-7 3v6c0 5.5 7 9 7 9z"/></svg></div><h3>Law 25 compliant</h3></div>
-      <ul><li><span class="em">Local or Canadian hosting</span> when needed</li><li>Every transfer to an external tool agreed with you and documented</li></ul></div>
-    <div class="sv v13-rv d3"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7.5 7.5l3 8M16.5 7.5l-3 8M8 6h8"/></svg></div><h3>Production coordination</h3></div>
-      <ul><li>Custom plant coordination tool to <span class="em">optimize productivity</span></li>
-          <li><span class="em">Make the plant talk</span>: your PLC and SCADA data, connected to your company memory</li>
-        </ul></div>
-    <div class="sv v13-rv d4"><div class="tete"><div class="ib"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></div><h3>Company memory</h3></div><ul><li>What your company knows, made usable by AI tools <span class="em">that know you</span></li></ul></div>
-  </div>
-</div></section>
+      <g id="lc-machine">
+        <path d="M-8 170h32v-15l9-10V83h19V58l70-8 6-11h39l10 13h27v15h7v7h-7v77l11 9v10h15v120H-8Z"/>
+        <path d="M33 57 145 32a17 17 0 0 1 20 12l-6 2a11 11 0 0 0-13-8L34 63Z"/>
+        <path class="lc-trait" d="M81 61h116M87 84h111M42 127v23l-12 13M188 92v59l11 10M9 178h186M16 192h135m-99 6h69"/>
+        <use href="#lc-stries" x="92" y="67"/>
+        <path class="lc-jour" d="M165 66h28v2h-28Zm0 5h28v2h-28Zm0 5h28v2h-28Z"/>
+        <g transform="translate(42 94)">
+          <circle r="42"/>
+          <g class="lc-trait">
+            <circle r="37"/><circle r="29"/><circle r="13"/>
+            <path d="M0-29v16M0 13v16M-29 0h16M13 0h16M-20-20l11 11M9 9l11 11M-20 20l11-11M9-9l11-11" style="stroke-width:3"/>
+          </g>
+          <circle class="lc-jour" r="6"/>
+        </g>
+        <use href="#lc-galet" transform="translate(148 49) scale(1.75)"/>
+        <path class="lc-jour" d="M88 94h23v17H88Zm27 0h23v17h-23Zm27 0h23v17h-23ZM88 115h23v8H88Zm27 0h23v8h-23Zm27 0h23v8h-23Z"/>
+        <path d="M94 94h4l-9 17h-4Zm7 0h2l-9 17h-2Zm49 0h7l-9 17h-7Z"/>
+        <path class="lc-trait" d="M66 170v-33h14m92 0h6v33M102 169v-27l-25-8m25 8h48l25-8m-25 8v27m-48 0h48M81 139l18 6m54 0 18-6M109 161h11"/>
+        <use href="#lc-stries" x="35" y="180"/>
+        <use href="#lc-rangee" x="151" y="185"/>
+      </g>
 
-<section class="prf" id="fond"><div class="wrap">
-  <div class="v13-rv"><div class="sn">02 · Context</div><h2 class="st">Your company's context, <span class="em">captured, structured, connected.</span></h2></div>
-  <div class="lt v13-rv d1">
-    <p>Capture the context scattered across your company (what sits in your files and in your employees’ heads, as much as what goes through meetings and email every day) and structure it into a company memory for your AI tools.</p>
-    <p>This rich context turns standard AI tools into tools that know the company in depth, and that make all the difference in the results and the help they can bring you.</p>
-  </div>
-</div></section>
+      <g id="lc-palettiseur">
+        <path d="M0 170h73l15-23V29h6V13h32v16h7v116l13 17h9v-5l10-9h166v142H0Z"/>
+        <use href="#lc-carton" x="26" y="142"/>
+        <use href="#lc-rangee" x="11" y="185"/>
+        <path class="lc-trait" d="M0 174h72M3 196h80M100 19h20M93 32h35M95 52v96l-14 22M125 51v97l14 21M105 56v94m11-94v94M80 184h65m-52 7h39"/>
+        <path class="lc-trait" stroke-dasharray="2 6" d="M110 59v90" style="stroke-width:5"/>
+        <use href="#lc-roue" transform="translate(110 166) scale(.72)"/>
+        <path d="M11 32h69v-7h61v7h144v17H141v6H80v-6H11Z"/>
+        <path d="M120 28Q139 13 191 14h41q30 0 42 16h-6q-11-12-36-12h-41q-47 0-64 10Z"/>
+        <path class="lc-trait" d="M18 37h58m-58 7h58M84 29h53v22H84ZM146 37h105m-105 7h105"/>
+        <use href="#lc-galet" x="98" y="40"/><use href="#lc-galet" x="123" y="40"/>
+        <path d="M251 51V31l7-6h44l9 7v19h-12v5h4v3h-15v-3h4v-5h-22v5h4v3h-15v-3h4v-5Z"/>
+        <path class="lc-accent" d="M255 47V33l5-4h40l7 5v13Z"/>
+        <path d="M255 43l9-14h5l-11 18h-3Zm8 4 11-18h5l-11 18Zm23-12h15v2h-15Zm0 5h10v2h-10Z"/>
+        <use href="#lc-carton" x="260" y="59"/>
+        <use href="#lc-carton" x="176" y="81"/><use href="#lc-carton" x="218" y="81"/>
+        <use href="#lc-carton" x="176" y="109"/><use href="#lc-carton" x="218" y="109"/><use href="#lc-carton" x="260" y="109"/>
+        <path d="M169 137h140v12H169Z"/>
+        <path class="lc-jour" d="M179 141h54v4h-54Zm66 0h54v4h-54Z"/>
+        <path class="lc-trait" d="M170 151h151M158 168h163M187 176h96m-58 6h38"/>
+        <use href="#lc-rangee" x="175" y="159"/><use href="#lc-rangee" x="251" y="159"/>
+      </g>
 
-<section id="qui"><div class="wrap">
-  <div class="v13-rv"><div class="sn">03 · Who</div><h2 class="st">Benoit <span class="em">Gagné.</span></h2></div>
-  <div class="f v13-rv d1" style="margin-top:32px">
-    <div class="fp rond"><img src="../portrait-rond-large-480.webp" alt="Benoit Gagné, engineer, president of Julau Conseil" width="180" height="180" loading="lazy"></div>
-    <div><h3 class="fn">Benoit Gagné, Eng.</h3><div class="fr">President · Julau Conseil inc. · Beloeil, Quebec</div>
-      <p class="fb">Mechanical engineer in plant optimization from 2008 to 2026: <span class="em">creative design of custom machines</span>, process optimization, machine automation.</p>
-      <p class="fb">Today I help Quebec SMEs get real work out of AI.</p></div>
-  </div>
-</div></section>
+      <g id="lc-camion">
+        <path d="M-6 179h8V69h177v108h7v-65h6V87l31 8q15 4 22 18l14 29 30 8 6 7v17h5v13l-12 4h-39l-7 12h-64v-14H98v11H15v-12H-6Z"/>
+        <path d="M-7 205h36v-6h63v6h150v-6h34v6h116v88H-7ZM110 188h60v11h-60Z"/>
+        <path class="lc-trait" d="M115 193h50M20 212h89m123 0h53"/>
+        <path class="lc-trait" d="M7 74h167M7 81h167M9 85v83h163V85M17 86v77h147V86M1 175h175m-69 7h68M13 180h83M192 116h48l15 31 33 9M191 121v57h33l17-16h49M197 94v16h39q-5-7-16-10ZM195 184h30m-34 5h32m-32 5h28M283 179h12m-12 5h8"/>
+        <path class="lc-jour" d="M198 122h27l10 20-37-3Zm32 0h7l10 21-6-1Zm-32 24h10v3h-10Zm84 15h9v5h-9Z"/>
+        <path d="M202 122h4l10 19h-4Zm8 0h2l10 19h-2Zm32 6h14v3h-14Zm10-4h7v13h-7Z"/>
+        <path class="lc-trait" d="M26 87v74M156 87v74M35 94h111M35 153h111M201 156h28l-15 15h-13Z"/>
+        <use href="#lc-stries" x="35" y="139"/>
+        <use href="#lc-stries" x="84" y="139"/>
+        <path class="lc-trait" d="M17 190a23 23 0 0 1 23-23h40a23 23 0 0 1 23 23M236 190a23 23 0 0 1 46 0"/>
+        <use href="#lc-roue" x="40" y="190"/><use href="#lc-roue" x="80" y="190"/><use href="#lc-roue" x="259" y="190"/>
+      </g>
+    </defs>
 
-<section class="cf" id="reserver"><div class="wrap">
-  <div class="v13-rv"><div class="sn">04 · Book</div>
-  <h2>Book 15 minutes <span class="em">with Benoit.</span></h2>
-  <p class="ld">Let's take 15 minutes together to discuss your company's potential and decide on the best next steps, together. Not sure where to start with AI? Start here.</p></div>
-  <div class="hc v13-rv d1">
-    <a href="https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact" class="btn b1 rouille" rel="noopener">Book 15 minutes with Benoit <svg class="ar" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-    <div class="dispo"><b>By phone, free of charge. Benoit calls you.</b><br>You receive the confirmation by email.</div>
-  </div>
-  <p class="autre v13-rv d2">Prefer to write? <a href="mailto:bgagne@julau.ai?subject=First%20contact%20%C2%B7%2015%20minutes">bgagne@julau.ai</a></p>
-</div></section>
-
-<footer><div class="wrap">
-  <div class="fgt">
-    <div><div class="logo"><svg class="lm" viewBox="0 0 100 100" aria-label="J"><text x="62" y="76" text-anchor="end" font-size="66">J</text><rect x="65" y="24" width="5" height="64"/></svg>Julau Conseil</div><p>Engineering and AI, Beloeil, Quebec.</p></div>
-    <div><h4>This page</h4><ul><li><a href="#services">Services</a></li><li><a href="#qui">Who</a></li><li><a href="#fond">Context</a></li><li><a href="https://agenticos-lab.tail023ea2.ts.net/bgagne/premier-contact" rel="noopener">Book 15 minutes with Benoit</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="mailto:bgagne@julau.ai">bgagne@julau.ai</a></li><li><a href="tel:+15142090384">514 209-0384</a></li><li>Beloeil, Quebec</li></ul></div>
-  </div>
-  <div class="fb2"><div>© 2026 Julau Conseil inc.</div><div>Made in Quebec</div></div>
-</div></footer>
-
-<script src="../v13-anim.js"></script>
-<script src="../site.js"></script>
-</body></html>
+    <g id="lc-horizon">
+      <g class="lc-large">
+        <path d="M-370 205H237v35H-370ZM1440 205h370v35h-370Z"/>
+        <use href="#lc-lettre" transform="translate(55 50) rotate(-16) scale(.88)"/>
+        <g transform="translate(139 94) rotate(15)">
+          <path d="M-15-21H5l10 10v32h-30Z"/>
+          <path class="lc-trait" d="M5-19v9h9M-10-10h9m-9 8h20m-20 5H9m-19 5H3"/>
+        </g>
+        <use href="#lc-lettre" transform="translate(216 56) rotate(-9) scale(1.14)"/>
+        <use href="#lc-tremie" x="226"/>
+        <use href="#lc-machine" x="407"/>
+        <use href="#lc-palettiseur" x="627"/>
+        <path d="M948 148 1080 179h22v30h8v42H948Z"/>
+        <path class="lc-trait" d="M948 151l132 31h10M948 168l127 30h10M950 176l83 20"/>
+        <g transform="translate(954 160) rotate(13.22)">
+          <use href="#lc-rangee"/><use href="#lc-galet" x="76"/><use href="#lc-galet" x="95"/><use href="#lc-galet" x="114"/>
+        </g>
+        <use href="#lc-camion" x="1096"/>
+      </g>
+      <g class="lc-compact" transform="translate(609 0)">
+        <path d="M-240 200H2v45H-240ZM835 195h230v50H835Z"/>
+        <use href="#lc-tremie" transform="translate(-3 24) scale(.86)"/>
+        <use href="#lc-machine" transform="translate(153 51) scale(.7)"/>
+        <use href="#lc-palettiseur" transform="translate(307 17) scale(.9)"/>
+        <path d="M596 150 629 179h13v31h12v41h-58Z"/>
+        <path class="lc-trait" d="M596 153l33 29h8m-41-16 29 26h9"/>
+        <use href="#lc-galet" x="602" y="165"/><use href="#lc-galet" x="616" y="177"/>
+        <use href="#lc-camion" transform="translate(636 70) scale(.61)"/>
+      </g>
+      <path d="M-370 216H1810V236H-370Z"/>
+    </g>
+  </svg>
+      <div class="feuille">
+        <div>
+          <h2 id="question">SO, WHAT <em class="em">HEADACHE</em> DO YOU WANT TO WORK ON?</h2>
+          <p>Call me or write to me, and we'll talk about it.</p>
+        </div>
+        <address>
+          <a href="tel:+14383655597"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#combine"/></svg>438 365-5597</a>
+          <a href="mailto:bgagne@julau.ai"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#enveloppe"/></svg>bgagne@julau.ai</a>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="feuille pied">
+      <span>Julau Conseil · Beloeil, Quebec · julau.ai</span>
+      <a href="privacy/">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>

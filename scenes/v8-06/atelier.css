@@ -1,0 +1,95 @@
+:root {
+  --serif: 'IBM Plex Serif', Georgia, serif;
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --grille: .15;
+  
+  --i: var(--ink); --b: var(--ink-2); --m: var(--ink-3); --g: var(--ink-4);
+  --l: var(--line); --f: var(--paper-3); --p: var(--paper);
+  --a: var(--accent); --r: var(--accent-2);
+}
+:root[data-theme="noir"] {
+  --grille: .32;
+  --i: var(--paper); --b: var(--paper-2); --m: var(--paper-3); --g: var(--line-2);
+  --l: var(--ink-3); --f: var(--ink-2); --p: var(--ink);
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 500 15px/1.5 var(--sans) }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: var(--grille);
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 46px 46px; background-position: -1px -1px;
+}
+.marge { width: min(91%, 1312px); margin: auto }
+figure, h1, p { margin: 0 }
+svg { display: block }
+a { text-decoration: none; color: inherit }
+.entete, .marque, .appel, a { display: flex; align-items: center }
+header { border-bottom: 1px solid var(--line) }
+.entete { height: 88px; gap: 30px }
+.marque { gap: 11px; font: 500 22px/1 var(--serif); letter-spacing: -.01em; margin-right: auto }
+.marque svg { height: 39px; fill: var(--ink) }
+.marque rect { fill: var(--accent) }
+.numero { gap: 11px; font: 500 14px var(--mono); letter-spacing: .02em; min-height: 46px }
+.numero:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--accent) }
+.icone { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round }
+button {
+  display: grid; place-content: center; cursor: pointer; width: 46px; height: 46px; background: var(--paper);
+  color: inherit; border: 1px solid var(--ink-4); border-radius: 2px;
+}
+button:hover { border-color: var(--ink); box-shadow: 4px 4px 0 var(--line-2) }
+button svg { grid-area: 1/1; transition: transform .35s, opacity .25s }
+.soleil, [data-theme="noir"] .lune, .lecture, .fige .arret { opacity: 0; transform: rotate(-70deg) scale(.6) }
+[data-theme="noir"] .soleil, .fige .lecture { opacity: 1; transform: none }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px }
+main {
+  display: grid; grid-template-columns: 37% 62%; gap: 1%; align-items: center;
+  min-height: calc(100svh - 89px); padding-block: clamp(40px, 6vh, 84px) clamp(56px, 11vh, 130px);
+}
+h1 { font: 400 clamp(42px, 5.1vw, 74px)/1.045 var(--serif); letter-spacing: -.048em; text-wrap: balance }
+em { color: var(--accent); white-space: nowrap }
+.texte p { margin-top: 26px; max-width: 26ch; font: 400 clamp(21px, 1.94vw, 28px)/1.28 var(--serif); letter-spacing: -.018em; text-wrap: balance }
+.appel { flex-wrap: wrap; gap: 18px 24px; margin-top: 38px }
+.appel a {
+  padding-inline: 22px; min-height: 56px; gap: 12px; background: var(--ink); color: var(--paper);
+  font-size: 18px; font-weight: 600; box-shadow: 4px 4px 0 var(--accent);
+}
+.appel a:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--accent) }
+figure { min-width: 0; position: relative }
+.intitule { font: 700 39px var(--sans); letter-spacing: -.9px; fill: var(--i); text-rendering: geometricPrecision }
+#convoyeur { width: 100%; height: auto; stroke-linejoin: round; stroke-linecap: round }
+#plaque { font: 500 55px var(--serif); letter-spacing: -.015em }
+#pause { position: absolute; left: 1.6%; bottom: 3% }
+@media (max-width: 1080px) {
+  .marge { width: 93% }
+  .appel { gap: 16px; font-size: 13px }
+  .appel a { font-size: 16px; padding-inline: 16px }
+}
+@media (max-width: 900px) {
+  .marge { width: min(90%, 650px) }
+  .entete { height: 70px; gap: 16px }
+  .marque { font-size: 19px }
+  .marque svg { height: 34px }
+  main { display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 48px; padding-block: 38px; min-height: calc(100svh - 71px) }
+  h1 { font-size: clamp(38px, 8.5vw, 60px); max-width: 17ch }
+  .texte p { margin-top: 16px }
+  .appel { margin-top: 24px }
+}
+@media (max-width: 630px) {
+  .numero { display: none }
+  main { gap: 40px; padding-block: 28px }
+  h1 { font-size: clamp(32px, 11.7vw, 53px) }
+  .texte p { font-size: 20px }
+  .appel { font-size: 13px; gap: 14px 18px }
+  .appel a { min-height: 49px }
+  #convoyeur { width: 106%; margin-left: -3% }
+  #pause { left: 0; bottom: 0 }
+}
+@media (max-width: 350px) {
+  .appel { gap: 12px; font-size: 12px }
+  .appel a { padding-inline: 12px; font-size: 15px }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important }
+  #pause { display: none }
+}
